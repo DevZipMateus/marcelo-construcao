@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Demonstração de Vitrine - Mercearia Vai Lá em Marcelo</title>
+  <meta name="description" content="Vitrine online da Mercearia Vai Lá em Marcelo — veja nossos produtos disponíveis com preços e detalhes atualizados.">
+  <meta name="robots" content="index, follow">
+  <meta name="language" content="pt-BR">
+  <link rel="canonical" href="https://merceariavailaemmarcelo.com.br/vitrine.html">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://merceariavailaemmarcelo.com.br/vitrine.html">
+  <meta property="og:title" content="Demonstração de Vitrine - Mercearia Vai Lá em Marcelo">
+  <meta property="og:description" content="Vitrine online da Mercearia Vai Lá em Marcelo — veja nossos produtos disponíveis com preços e detalhes atualizados.">
+  <meta property="og:image" content="logo-pequena.png">
+  <meta property="og:locale" content="pt_BR">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/jpeg" href="logo-pequena.png">
+  <link rel="shortcut icon" href="logo-pequena.png">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&family=Open+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <style>
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    :root {
+      --navy: #1e2d40;
+      --red: #c8232b;
+      --red-hover: #a81c23;
+      --white: #ffffff;
+    }
+
+    html, body {
+      overflow: hidden;
+      height: 100vh;
+    }
+
+    /* ── HEADER ── */
+    header {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 80px;
+      width: 100%;
+      z-index: 10;
+      background-color: var(--navy);
+      box-shadow: 0 2px 12px rgba(0,0,0,0.25);
+    }
+
+    .header-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 80px;
+    }
+
+    .logo-wrap {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+    }
+
+    .logo-wrap img {
+      height: 52px;
+      width: auto;
+    }
+
+    .logo-text {
+      display: flex;
+      flex-direction: column;
+      line-height: 1.2;
+    }
+
+    .logo-text span:first-child {
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 800;
+      font-size: 1.1rem;
+      color: #ffffff;
+      letter-spacing: 0.04em;
+    }
+
+    .logo-text span:last-child {
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 600;
+      font-size: 0.7rem;
+      color: var(--red);
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+    }
+
+    nav {
+      display: flex;
+      align-items: center;
+      gap: 32px;
+    }
+
+    nav a {
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 600;
+      font-size: 0.85rem;
+      color: rgba(255,255,255,0.85);
+      text-decoration: none;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      transition: color 0.2s;
+    }
+
+    nav a:hover, nav a:focus {
+      color: var(--red);
+      outline: none;
+    }
+
+    nav a.nav-current {
+      color: #ffffff;
+      border-bottom: 2px solid var(--red);
+      padding-bottom: 2px;
+    }
+
+    .nav-cta {
+      background-color: var(--red);
+      color: #ffffff !important;
+      padding: 8px 20px;
+      border-radius: 6px;
+      transition: background-color 0.2s !important;
+    }
+
+    .nav-cta:hover, .nav-cta:focus {
+      background-color: var(--red-hover) !important;
+      color: #ffffff !important;
+    }
+
+    .hamburger {
+      display: none;
+      flex-direction: column;
+      gap: 5px;
+      background: none;
+      border: none;
+      cursor: pointer;
+      padding: 4px;
+    }
+
+    .hamburger span {
+      display: block;
+      width: 25px;
+      height: 2px;
+      background-color: #ffffff;
+      border-radius: 2px;
+      transition: all 0.3s;
+    }
+
+    /* ── MOBILE NAV ── */
+    .mobile-nav {
+      display: none;
+      flex-direction: column;
+      background-color: var(--navy);
+      border-top: 1px solid rgba(255,255,255,0.1);
+      padding: 16px 24px;
+      gap: 4px;
+      position: fixed;
+      top: 80px;
+      left: 0;
+      right: 0;
+      z-index: 9;
+    }
+
+    .mobile-nav.open {
+      display: flex;
+    }
+
+    .mobile-nav a {
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 600;
+      font-size: 0.9rem;
+      color: rgba(255,255,255,0.85);
+      text-decoration: none;
+      padding: 10px 0;
+      border-bottom: 1px solid rgba(255,255,255,0.08);
+      transition: color 0.2s;
+    }
+
+    .mobile-nav a:last-child {
+      border-bottom: none;
+      color: var(--red);
+    }
+
+    .mobile-nav a:hover {
+      color: var(--red);
+    }
+
+    .mobile-nav a.nav-current {
+      color: #ffffff;
+    }
+
+    /* ── IFRAME ── */
+    iframe#vitrine-frame {
+      position: fixed;
+      top: 80px;
+      left: 0;
+      right: 0;
+      bottom: 63px;
+      width: 100%;
+      height: calc(100vh - 143px);
+      border: none;
+      display: block;
+    }
+
+    /* ── BADGE MONTESITE ── */
+    #montesite-footer-badge {
+      position: fixed !important;
+      bottom: 0 !important;
+      height: 63px !important;
+      z-index: 10 !important;
+    }
+
+    /* ── RESPONSIVO MOBILE ── */
+    @media (max-width: 900px) {
+      nav {
+        display: none;
+      }
+
+      .hamburger {
+        display: flex;
+      }
+    }
+
+    @media (max-width: 768px) {
+      /* Garante que os botões de navegação da vitrine não sumam no mobile */
+      iframe#vitrine-frame {
+        padding-bottom: 50px !important;
+        height: calc(100vh - 193px) !important;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <div class="header-inner">
+      <a href="index.html" class="logo-wrap" aria-label="Mercearia Vai Lá em Marcelo - Voltar ao início">
+        <img src="logo-pequena.png" alt="Logo Mercearia Vai Lá em Marcelo">
+        <div class="logo-text">
+          <span>Mercearia</span>
+          <span>Vai Lá em Marcelo</span>
+        </div>
+      </a>
+      <nav aria-label="Navegação principal">
+        <a href="index.html">Início</a>
+        <a href="index.html#sobre">Sobre</a>
+        <a href="index.html#produtos">Produtos</a>
+        <a href="index.html#diferenciais">Diferenciais</a>
+        <a href="vitrine.html" class="nav-current">Vitrine</a>
+        <a href="index.html#contato" class="nav-cta">Contato</a>
+      </nav>
+      <button class="hamburger" id="hamburger" aria-label="Abrir menu" aria-expanded="false" aria-controls="mobile-nav">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Navegação móvel">
+      <a href="index.html" onclick="closeMobileNav()">Início</a>
+      <a href="index.html#sobre" onclick="closeMobileNav()">Sobre</a>
+      <a href="index.html#produtos" onclick="closeMobileNav()">Produtos</a>
+      <a href="index.html#diferenciais" onclick="closeMobileNav()">Diferenciais</a>
+      <a href="vitrine.html" class="nav-current" onclick="closeMobileNav()">Vitrine</a>
+      <a href="index.html#contato" onclick="closeMobileNav()">Contato</a>
+    </nav>
+  </header>
+
+  <!-- IFRAME CENTRAL -->
+  <iframe
+    id="vitrine-frame"
+    src="https://marcelolima.egestor.com.br/vitrine/"
+    title="Vitrine online - Mercearia Vai Lá em Marcelo"
+    allowfullscreen
+    loading="lazy"
+  ></iframe>
+
+  <!-- Badge MonteSite -->
+  <div id="montesite-footer-badge"></div>
+  <script src="https://vaabpicspdbolvutnscp.supabase.co/functions/v1/get-footer-iframe"></script>
+
+  <script>
+    const hamburger = document.getElementById('hamburger');
+    const mobileNav = document.getElementById('mobile-nav');
+
+    hamburger.addEventListener('click', function() {
+      const isOpen = mobileNav.classList.toggle('open');
+      hamburger.setAttribute('aria-expanded', isOpen);
+    });
+
+    function closeMobileNav() {
+      mobileNav.classList.remove('open');
+      hamburger.setAttribute('aria-expanded', 'false');
+    }
+  </script>
+
+</body>
+</html>

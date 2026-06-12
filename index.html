@@ -18,8 +18,8 @@
   <meta property="og:locale" content="pt_BR">
 
   <!-- Favicon -->
-  <link rel="icon" type="image/jpeg" href="1778531065566_screenshot_20260510_010802_chrome.jpg">
-  <link rel="shortcut icon" href="1778531065566_screenshot_20260510_010802_chrome.jpg">
+  <link rel="icon" type="image/png" href="logo-pequena.png">
+  <link rel="shortcut icon" href="logo-pequena.png">
 
   <!-- Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -34,13 +34,15 @@
     }
 
     :root {
-      --navy: #1e2d40;
-      --red: #c8232b;
-      --red-hover: #a81c23;
+      --navy: #1e293b;
+      --blue: #0ea5e9;
+      --blue-dark: #0284c7;
+      --red: #f59e0b;
+      --red-hover: #d97706;
       --white: #ffffff;
-      --gray-light: #f4f6f8;
+      --gray-light: #f0f9ff;
       --gray-text: #4a5568;
-      --gray-border: #e2e8f0;
+      --gray-border: #dbeafe;
     }
 
     html {
@@ -61,8 +63,8 @@
       left: 0;
       right: 0;
       z-index: 1000;
-      background-color: var(--navy);
-      box-shadow: 0 2px 12px rgba(0,0,0,0.25);
+      background-color: var(--blue);
+      box-shadow: 0 2px 12px rgba(14,165,233,0.3);
     }
 
     .header-inner {
@@ -85,9 +87,6 @@
     .logo-wrap img {
       height: 52px;
       width: auto;
-      border-radius: 6px;
-      background: #fff;
-      padding: 3px;
     }
 
     .logo-text {
@@ -137,7 +136,7 @@
 
     .nav-cta {
       background-color: var(--red);
-      color: #ffffff !important;
+      color: #1c1917 !important;
       padding: 8px 20px;
       border-radius: 6px;
       transition: background-color 0.2s !important;
@@ -145,7 +144,7 @@
 
     .nav-cta:hover, .nav-cta:focus {
       background-color: var(--red-hover) !important;
-      color: #ffffff !important;
+      color: #1c1917 !important;
     }
 
     .hamburger {
@@ -167,22 +166,44 @@
       transition: all 0.3s;
     }
 
+    .hero-info {
+      display: flex;
+      gap: 20px;
+      flex-wrap: wrap;
+      margin-top: 4px;
+    }
+
+    .hero-info-item {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      color: rgba(255,255,255,0.9);
+      font-size: 1rem;
+      font-weight: 500;
+    }
+
+    .hero-info-item svg {
+      width: 18px;
+      height: 18px;
+      stroke: var(--red);
+      fill: none;
+      stroke-width: 2;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      flex-shrink: 0;
+    }
+
     /* ── HERO ── */
     #hero {
       padding-top: 70px;
       min-height: 100vh;
       display: flex;
       align-items: center;
-      background: linear-gradient(135deg, var(--navy) 0%, #263a52 60%, #1a2535 100%);
+      background:
+        linear-gradient(135deg, rgba(30,41,59,0.72) 0%, rgba(30,41,59,0.60) 50%, rgba(30,41,59,0.72) 100%),
+        url('hero-bg.jpg') center center / cover no-repeat;
       position: relative;
       overflow: hidden;
-    }
-
-    #hero::before {
-      content: '';
-      position: absolute;
-      inset: 0;
-      background: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='0.03'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
     }
 
     #hero::after {
@@ -194,7 +215,7 @@
       width: 500px;
       height: 500px;
       border-radius: 50%;
-      background: rgba(200,35,43,0.08);
+      background: rgba(245,158,11,0.10);
       pointer-events: none;
     }
 
@@ -220,9 +241,9 @@
       display: inline-flex;
       align-items: center;
       gap: 8px;
-      background: rgba(200,35,43,0.15);
-      border: 1px solid rgba(200,35,43,0.4);
-      color: #f87171;
+      background: rgba(14,165,233,0.18);
+      border: 1px solid rgba(14,165,233,0.45);
+      color: #bae6fd;
       font-family: 'Montserrat', sans-serif;
       font-weight: 600;
       font-size: 0.78rem;
@@ -238,7 +259,7 @@
       width: 6px;
       height: 6px;
       border-radius: 50%;
-      background-color: #f87171;
+      background-color: #bae6fd;
     }
 
     h1 {
@@ -255,8 +276,8 @@
     }
 
     .hero-desc {
-      font-size: 1.1rem;
-      color: rgba(255,255,255,0.78);
+      font-size: 1.2rem;
+      color: rgba(255,255,255,0.88);
       max-width: 480px;
       line-height: 1.7;
     }
@@ -281,7 +302,7 @@
       align-items: center;
       gap: 8px;
       background-color: var(--red);
-      color: #ffffff;
+      color: #1c1917;
       font-family: 'Montserrat', sans-serif;
       font-weight: 700;
       font-size: 0.9rem;
@@ -294,6 +315,7 @@
 
     .btn-primary:hover, .btn-primary:focus {
       background-color: var(--red-hover);
+      color: #1c1917;
       transform: translateY(-2px);
       outline: none;
     }
@@ -329,21 +351,23 @@
     }
 
     .hero-logo-box {
-      background: rgba(255,255,255,0.07);
-      border: 1px solid rgba(255,255,255,0.12);
+      background: rgba(15,23,42,0.65);
+      border: 1px solid rgba(255,255,255,0.18);
       border-radius: 24px;
       padding: 48px 40px;
       display: flex;
       flex-direction: column;
       align-items: center;
       gap: 20px;
-      backdrop-filter: blur(8px);
+      backdrop-filter: blur(14px);
     }
 
     .hero-logo-box img {
       width: 220px;
       height: auto;
       border-radius: 12px;
+      background: #ffffff;
+      padding: 16px;
     }
 
     .hero-stats {
@@ -433,7 +457,7 @@
 
     .sobre-text p {
       color: var(--gray-text);
-      font-size: 1rem;
+      font-size: 1.12rem;
       line-height: 1.8;
     }
 
@@ -460,8 +484,19 @@
     }
 
     .value-icon {
-      font-size: 1.8rem;
       line-height: 1;
+      display: flex;
+      align-items: center;
+    }
+
+    .value-icon svg {
+      width: 32px;
+      height: 32px;
+      stroke: var(--red);
+      fill: none;
+      stroke-width: 2;
+      stroke-linecap: round;
+      stroke-linejoin: round;
     }
 
     h3 {
@@ -472,7 +507,7 @@
     }
 
     .value-card p {
-      font-size: 0.85rem;
+      font-size: 0.97rem;
       color: var(--gray-text);
       line-height: 1.6;
     }
@@ -484,7 +519,7 @@
     }
 
     .sobre-highlight {
-      background: var(--navy);
+      background: var(--blue);
       border-radius: 20px;
       padding: 40px;
       color: #ffffff;
@@ -501,7 +536,8 @@
     }
 
     .sobre-highlight p {
-      color: rgba(255,255,255,0.78);
+      color: rgba(255,255,255,0.88);
+      font-size: 1.08rem;
       line-height: 1.7;
     }
 
@@ -536,8 +572,17 @@
       display: flex;
       align-items: center;
       justify-content: center;
-      font-size: 1.4rem;
       flex-shrink: 0;
+    }
+
+    .horario-icon svg {
+      width: 24px;
+      height: 24px;
+      stroke: var(--red);
+      fill: none;
+      stroke-width: 2;
+      stroke-linecap: round;
+      stroke-linejoin: round;
     }
 
     .horario-text h3 {
@@ -556,7 +601,10 @@
 
     /* ── PRODUTOS ── */
     #produtos {
-      background-color: #ffffff;
+      background:
+        linear-gradient(to bottom, rgba(255,255,255,0.72) 0%, rgba(244,246,248,0.78) 100%),
+        url('produtos-bg.png') center center / cover no-repeat;
+      background-attachment: fixed;
     }
 
     .produtos-grid {
@@ -566,37 +614,62 @@
     }
 
     .produto-card {
-      background: var(--gray-light);
+      background: var(--white);
       border: 1px solid var(--gray-border);
       border-radius: 16px;
-      padding: 32px 24px;
+      overflow: hidden;
       text-align: center;
       display: flex;
       flex-direction: column;
       align-items: center;
-      gap: 16px;
+      gap: 0;
       transition: box-shadow 0.2s, transform 0.2s;
     }
 
     .produto-card:hover {
-      box-shadow: 0 12px 32px rgba(30,45,64,0.12);
+      box-shadow: 0 12px 32px rgba(30,45,64,0.14);
       transform: translateY(-4px);
+    }
+
+    .produto-card-img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+      display: block;
+      flex-shrink: 0;
+    }
+
+    .produto-card-body {
+      padding: 24px 20px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 12px;
+      flex: 1;
     }
 
     .produto-card:first-child {
       grid-column: span 1;
-      border-top: 4px solid var(--red);
     }
 
     .produto-icon {
       width: 72px;
       height: 72px;
-      background: var(--navy);
+      background: var(--blue);
       border-radius: 18px;
       display: flex;
       align-items: center;
       justify-content: center;
-      font-size: 2rem;
+    }
+
+    .produto-icon svg {
+      width: 34px;
+      height: 34px;
+      stroke: #ffffff;
+      fill: none;
+      stroke-width: 1.75;
+      stroke-linecap: round;
+      stroke-linejoin: round;
     }
 
     .produto-card h3 {
@@ -607,7 +680,7 @@
     }
 
     .produto-card p {
-      font-size: 0.9rem;
+      font-size: 1rem;
       color: var(--gray-text);
       line-height: 1.7;
     }
@@ -619,13 +692,13 @@
 
     .produtos-cta p {
       color: var(--gray-text);
-      font-size: 1.05rem;
+      font-size: 1.15rem;
       margin-bottom: 20px;
     }
 
     /* ── DIFERENCIAL ── */
     #diferenciais {
-      background: var(--navy);
+      background: var(--blue);
       color: #ffffff;
     }
 
@@ -663,8 +736,8 @@
     }
 
     .diferencial-item p {
-      color: rgba(255,255,255,0.6);
-      font-size: 0.85rem;
+      color: rgba(255,255,255,0.75);
+      font-size: 0.97rem;
       margin-top: 8px;
       line-height: 1.6;
     }
@@ -684,9 +757,10 @@
 
     .contato-grid {
       display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 48px;
-      align-items: start;
+      grid-template-columns: 1fr;
+      max-width: 680px;
+      margin: 0 auto;
+      gap: 32px;
     }
 
     .contato-info {
@@ -697,7 +771,7 @@
 
     .contato-info p {
       color: var(--gray-text);
-      font-size: 1rem;
+      font-size: 1.12rem;
       line-height: 1.7;
     }
 
@@ -716,13 +790,22 @@
     .contato-item-icon {
       width: 44px;
       height: 44px;
-      background: var(--navy);
+      background: var(--blue);
       border-radius: 10px;
       display: flex;
       align-items: center;
       justify-content: center;
-      font-size: 1.1rem;
       flex-shrink: 0;
+    }
+
+    .contato-item-icon svg {
+      width: 20px;
+      height: 20px;
+      stroke: #ffffff;
+      fill: none;
+      stroke-width: 2;
+      stroke-linecap: round;
+      stroke-linejoin: round;
     }
 
     .contato-item-text h3 {
@@ -736,7 +819,7 @@
     .contato-item-text p, .contato-item-text a {
       font-family: 'Montserrat', sans-serif;
       font-weight: 600;
-      font-size: 0.95rem;
+      font-size: 1.05rem;
       color: var(--navy);
       text-decoration: none;
       margin-top: 4px;
@@ -745,74 +828,6 @@
 
     .contato-item-text a:hover {
       color: var(--red);
-    }
-
-    .contato-form {
-      background: #ffffff;
-      border: 1px solid var(--gray-border);
-      border-radius: 20px;
-      padding: 36px;
-      display: flex;
-      flex-direction: column;
-      gap: 20px;
-    }
-
-    .contato-form h3 {
-      font-family: 'Montserrat', sans-serif;
-      font-weight: 700;
-      font-size: 1.2rem;
-      color: var(--navy);
-    }
-
-    .form-group {
-      display: flex;
-      flex-direction: column;
-      gap: 6px;
-    }
-
-    .form-group label {
-      font-size: 0.85rem;
-      font-weight: 600;
-      color: var(--navy);
-    }
-
-    .form-group input,
-    .form-group textarea {
-      border: 1.5px solid var(--gray-border);
-      border-radius: 8px;
-      padding: 12px 14px;
-      font-family: 'Open Sans', sans-serif;
-      font-size: 0.9rem;
-      color: var(--navy);
-      background: #f9fafb;
-      transition: border-color 0.2s;
-      resize: none;
-    }
-
-    .form-group input:focus,
-    .form-group textarea:focus {
-      outline: none;
-      border-color: var(--red);
-      background: #ffffff;
-    }
-
-    .btn-form {
-      background-color: var(--red);
-      color: #ffffff;
-      font-family: 'Montserrat', sans-serif;
-      font-weight: 700;
-      font-size: 0.9rem;
-      padding: 14px;
-      border: none;
-      border-radius: 8px;
-      cursor: pointer;
-      letter-spacing: 0.04em;
-      transition: background-color 0.2s;
-    }
-
-    .btn-form:hover, .btn-form:focus {
-      background-color: var(--red-hover);
-      outline: none;
     }
 
     .whatsapp-cta {
@@ -850,9 +865,119 @@
       opacity: 0.85;
     }
 
+    /* ── VITRINE BANNER (seção produtos) ── */
+    .vitrine-produtos-banner {
+      margin-top: 40px;
+      background: linear-gradient(135deg, var(--blue-dark) 0%, var(--blue) 100%);
+      border-radius: 16px;
+      padding: 32px 40px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+      flex-wrap: wrap;
+    }
+
+    .vitrine-produtos-banner-text {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .vitrine-produtos-banner-text h3 {
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 800;
+      font-size: 1.25rem;
+      color: #ffffff;
+    }
+
+    .vitrine-produtos-banner-text p {
+      color: rgba(255,255,255,0.85);
+      font-size: 1.05rem;
+    }
+
+    .btn-vitrine {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background-color: var(--red);
+      color: #1c1917;
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 700;
+      font-size: 0.9rem;
+      padding: 14px 28px;
+      border-radius: 8px;
+      text-decoration: none;
+      white-space: nowrap;
+      transition: background-color 0.2s, transform 0.15s;
+      letter-spacing: 0.04em;
+    }
+
+    .btn-vitrine:hover, .btn-vitrine:focus {
+      background-color: var(--red-hover);
+      color: #1c1917;
+      transform: translateY(-2px);
+      outline: none;
+    }
+
+    /* ── VITRINE CTA PRÉ-CONTATO ── */
+    #vitrine-cta {
+      background: #fffbeb;
+      border-top: 3px solid var(--red);
+      border-bottom: 3px solid var(--red);
+      padding: 64px 24px;
+    }
+
+    .vitrine-cta-inner {
+      max-width: 800px;
+      margin: 0 auto;
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 20px;
+    }
+
+    .vitrine-cta-inner h2 {
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 800;
+      font-size: clamp(1.6rem, 3vw, 2.2rem);
+      color: var(--navy);
+      line-height: 1.2;
+    }
+
+    .vitrine-cta-inner p {
+      color: var(--gray-text);
+      font-size: 1.15rem;
+      max-width: 560px;
+      line-height: 1.7;
+    }
+
+    .btn-vitrine-outline {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      background-color: var(--blue);
+      color: #ffffff;
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 700;
+      font-size: 1rem;
+      padding: 16px 36px;
+      border-radius: 8px;
+      text-decoration: none;
+      transition: background-color 0.2s, transform 0.15s;
+      letter-spacing: 0.04em;
+    }
+
+    .btn-vitrine-outline:hover, .btn-vitrine-outline:focus {
+      background-color: var(--blue-dark);
+      transform: translateY(-2px);
+      outline: none;
+    }
+
     /* ── FOOTER ── */
     footer {
-      background: var(--navy);
+      background: #0c4a6e;
       color: rgba(255,255,255,0.75);
       padding: 48px 24px 24px;
     }
@@ -884,9 +1009,6 @@
     .footer-logo img {
       height: 44px;
       width: auto;
-      border-radius: 6px;
-      background: #fff;
-      padding: 2px;
     }
 
     .footer-logo-text {
@@ -898,7 +1020,7 @@
     }
 
     .footer-brand p {
-      font-size: 0.88rem;
+      font-size: 0.97rem;
       line-height: 1.7;
       max-width: 300px;
     }
@@ -932,8 +1054,8 @@
     }
 
     .footer-col ul li p {
-      font-size: 0.88rem;
-      color: rgba(255,255,255,0.65);
+      font-size: 0.97rem;
+      color: rgba(255,255,255,0.75);
     }
 
     .footer-bottom {
@@ -947,7 +1069,7 @@
     }
 
     .footer-bottom p {
-      font-size: 0.82rem;
+      font-size: 0.92rem;
     }
 
     .footer-bottom span {
@@ -988,8 +1110,8 @@
     .mobile-nav {
       display: none;
       flex-direction: column;
-      background-color: var(--navy);
-      border-top: 1px solid rgba(255,255,255,0.1);
+      background-color: var(--blue);
+      border-top: 1px solid rgba(255,255,255,0.15);
       padding: 16px 24px;
       gap: 4px;
     }
@@ -1037,8 +1159,7 @@
         display: none;
       }
 
-      .sobre-grid,
-      .contato-grid {
+      .sobre-grid {
         grid-template-columns: 1fr;
       }
 
@@ -1117,16 +1238,18 @@
   <header>
     <div class="header-inner">
       <a href="#hero" class="logo-wrap" aria-label="Mercearia Vai Lá em Marcelo - Voltar ao início">
-        <img src="1778531065566_screenshot_20260510_010802_chrome.jpg" alt="Logo Mercearia Vai Lá em Marcelo">
+        <img src="logo-pequena.png" alt="Logo Mercearia Vai Lá em Marcelo">
         <div class="logo-text">
           <span>Mercearia</span>
           <span>Vai Lá em Marcelo</span>
         </div>
       </a>
       <nav aria-label="Navegação principal">
+        <a href="#hero">Início</a>
         <a href="#sobre">Sobre</a>
         <a href="#produtos">Produtos</a>
         <a href="#diferenciais">Diferenciais</a>
+        <a href="vitrine.html">Vitrine</a>
         <a href="#contato" class="nav-cta">Contato</a>
       </nav>
       <button class="hamburger" id="hamburger" aria-label="Abrir menu" aria-expanded="false" aria-controls="mobile-nav">
@@ -1136,9 +1259,11 @@
       </button>
     </div>
     <nav class="mobile-nav" id="mobile-nav" aria-label="Navegação móvel">
+      <a href="#hero" onclick="closeMobileNav()">Início</a>
       <a href="#sobre" onclick="closeMobileNav()">Sobre</a>
       <a href="#produtos" onclick="closeMobileNav()">Produtos</a>
       <a href="#diferenciais" onclick="closeMobileNav()">Diferenciais</a>
+      <a href="vitrine.html" onclick="closeMobileNav()">Vitrine</a>
       <a href="#contato" onclick="closeMobileNav()">Contato</a>
     </nav>
   </header>
@@ -1155,7 +1280,17 @@
         <h2 style="font-family:'Open Sans',sans-serif;font-weight:400;font-size:1.1rem;color:rgba(255,255,255,0.78);max-width:480px;line-height:1.7;font-size:inherit;">
           Tudo o que sua família precisa em um só lugar: alimentos frescos, utensílios e variedades com atendimento de qualidade e preços que cabem no bolso.
         </h2>
-        <p class="hero-slogan">✦ O melhor para sua família ✦</p>
+        <p class="hero-slogan">— O melhor para sua família —</p>
+        <div class="hero-info">
+          <span class="hero-info-item">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            Rua da Alegria, 26
+          </span>
+          <span class="hero-info-item">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+            Seg. a Sáb.: 08h às 22h
+          </span>
+        </div>
         <div class="hero-buttons">
           <a href="https://wa.me/55SEUNUMERO" class="btn-primary" aria-label="Fale conosco pelo WhatsApp">
             <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
@@ -1168,7 +1303,7 @@
       </div>
       <div class="hero-image-wrap">
         <div class="hero-logo-box">
-          <img src="1778531065566_screenshot_20260510_010802_chrome.jpg" alt="Mercearia Vai Lá em Marcelo - logo">
+          <img src="logo-grande.png" alt="Mercearia Vai Lá em Marcelo - logo">
           <div class="hero-stats">
             <div class="stat">
               <div class="stat-num">9+</div>
@@ -1203,22 +1338,22 @@
           <p>Nosso compromisso vai além de vender — queremos ser parceiros de confiança no cotidiano da sua família, com atendimento humano, preços justos e sempre a conveniência de encontrar tudo em um só lugar.</p>
           <div class="sobre-values">
             <div class="value-card">
-              <div class="value-icon" aria-hidden="true">🎯</div>
+              <div class="value-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg></div>
               <h3>Missão</h3>
               <p>Oferecer o melhor atendimento e produtos de qualidade para nossos clientes.</p>
             </div>
             <div class="value-card">
-              <div class="value-icon" aria-hidden="true">🔭</div>
+              <div class="value-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg></div>
               <h3>Visão</h3>
               <p>Ser a mercearia de referência da região, reconhecida pela confiança e excelência.</p>
             </div>
             <div class="value-card">
-              <div class="value-icon" aria-hidden="true">💚</div>
+              <div class="value-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg></div>
               <h3>Valores</h3>
               <p>Honestidade, qualidade, respeito e carinho com cada cliente atendido.</p>
             </div>
             <div class="value-card">
-              <div class="value-icon" aria-hidden="true">🤝</div>
+              <div class="value-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></div>
               <h3>Comprometimento</h3>
               <p>Estamos aqui para facilitar o dia a dia da sua família com dedicação.</p>
             </div>
@@ -1231,7 +1366,7 @@
             <p>Surgimos com o desejo de entregar mais do que produtos — entregamos experiência, acolhimento e a segurança de encontrar sempre o que sua família precisa, com a qualidade que você merece.</p>
           </div>
           <div class="horario-box">
-            <div class="horario-icon" aria-hidden="true">🕗</div>
+            <div class="horario-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg></div>
             <div class="horario-text">
               <h3>Horário de funcionamento</h3>
               <p>Segunda a sábado, das 08h às 22h</p>
@@ -1252,36 +1387,66 @@
       </div>
       <div class="produtos-grid">
         <div class="produto-card">
-          <div class="produto-icon" aria-hidden="true">🛒</div>
-          <h3>Alimentos e mercearia</h3>
-          <p>Ampla variedade de produtos alimentícios: grãos, laticínios, enlatados, temperos, massas, biscoitos, bebidas e muito mais para abastecer sua despensa.</p>
+          <img src="images/alimentos-mercearia.jpg" alt="Prateleira de alimentos e mercearia" class="produto-card-img">
+          <div class="produto-card-body">
+            <div class="produto-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg></div>
+            <h3>Alimentos e mercearia</h3>
+            <p>Ampla variedade de produtos alimentícios: grãos, laticínios, enlatados, temperos, massas, biscoitos, bebidas e muito mais para abastecer sua despensa.</p>
+          </div>
         </div>
         <div class="produto-card">
-          <div class="produto-icon" aria-hidden="true">🥬</div>
-          <h3>Hortifrúti e frescos</h3>
-          <p>Frutas, legumes e verduras selecionados com critério para garantir frescor e qualidade na mesa da sua família.</p>
+          <img src="images/hortifruti.jpg" alt="Seção de hortifrúti com frutas e verduras" class="produto-card-img">
+          <div class="produto-card-body">
+            <div class="produto-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 22c4.97 0 9-4.03 9-9-4.97 0-9 4.03-9 9z"/><path d="M12 22c0-4.97-4.03-9-9-9 0 4.97 4.03 9 9 9z"/><path d="M12 2C6.48 2 2 6.48 2 12"/><path d="M12 2c5.52 0 10 4.48 10 10"/><path d="M12 22V2"/></svg></div>
+            <h3>Hortifrúti e frescos</h3>
+            <p>Frutas, legumes e verduras selecionados com critério para garantir frescor e qualidade na mesa da sua família.</p>
+          </div>
         </div>
         <div class="produto-card">
-          <div class="produto-icon" aria-hidden="true">🧹</div>
-          <h3>Limpeza e higiene</h3>
-          <p>Produtos de limpeza doméstica, higiene pessoal e cuidados com a casa para manter tudo em ordem no seu lar.</p>
+          <img src="images/limpeza.jpg" alt="Produtos de limpeza e higiene" class="produto-card-img">
+          <div class="produto-card-body">
+            <div class="produto-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 22V12"/><path d="M5 12H2a10 10 0 0 0 20 0h-3"/><path d="M8 12a4 4 0 0 1 8 0"/><path d="M12 2v4"/><path d="M4.93 4.93l2.83 2.83"/><path d="M19.07 4.93l-2.83 2.83"/></svg></div>
+            <h3>Limpeza e higiene</h3>
+            <p>Produtos de limpeza doméstica, higiene pessoal e cuidados com a casa para manter tudo em ordem no seu lar.</p>
+          </div>
         </div>
         <div class="produto-card">
-          <div class="produto-icon" aria-hidden="true">🍳</div>
-          <h3>Utensílios domésticos</h3>
-          <p>Utensílios práticos para a cozinha e o dia a dia, facilitando a rotina com itens de qualidade e bom custo-benefício.</p>
+          <img src="images/utensilios.jpg" alt="Utensílios domésticos de madeira" class="produto-card-img">
+          <div class="produto-card-body">
+            <div class="produto-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2"/><path d="M7 2v20"/><path d="M17 2v6.5"/><path d="M21 2v6.5"/><path d="M17 8.5h4"/><path d="M19 8.5V22"/></svg></div>
+            <h3>Utensílios domésticos</h3>
+            <p>Utensílios práticos para a cozinha e o dia a dia, facilitando a rotina com itens de qualidade e bom custo-benefício.</p>
+          </div>
         </div>
         <div class="produto-card">
-          <div class="produto-icon" aria-hidden="true">🎁</div>
-          <h3>Variedades e novidades</h3>
-          <p>Uma seleção especial de produtos variados para atender diferentes necessidades e surpreender você a cada visita.</p>
+          <img src="images/variedades.jpg" alt="Variedades e novidades da loja" class="produto-card-img">
+          <div class="produto-card-body">
+            <div class="produto-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><polyline points="20 12 20 22 4 22 4 12"/><rect x="2" y="7" width="20" height="5"/><line x1="12" y1="22" x2="12" y2="7"/><path d="M12 7H7.5a2.5 2.5 0 0 1 0-5C11 2 12 7 12 7z"/><path d="M12 7h4.5a2.5 2.5 0 0 0 0-5C13 2 12 7 12 7z"/></svg></div>
+            <h3>Variedades e novidades</h3>
+            <p>Uma seleção especial de produtos variados para atender diferentes necessidades e surpreender você a cada visita.</p>
+          </div>
         </div>
         <div class="produto-card">
-          <div class="produto-icon" aria-hidden="true">🥤</div>
-          <h3>Bebidas e conveniência</h3>
-          <p>Refrigerantes, sucos, águas, cervejas e bebidas diversas para todas as ocasiões, da festa do dia a dia ao fim de semana especial.</p>
+          <img src="images/bebidas.jpg" alt="Seção de bebidas diversas" class="produto-card-img">
+          <div class="produto-card-body">
+            <div class="produto-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><line x1="8" y1="2" x2="8" y2="6"/><line x1="12" y1="2" x2="12" y2="6"/><line x1="16" y1="2" x2="16" y2="6"/><path d="M18 6H6l2 14h8l2-14z"/></svg></div>
+            <h3>Bebidas e conveniência</h3>
+            <p>Refrigerantes, sucos, águas, cervejas e bebidas diversas para todas as ocasiões, da festa do dia a dia ao fim de semana especial.</p>
+          </div>
         </div>
       </div>
+      <!-- Banner Vitrine -->
+      <div class="vitrine-produtos-banner">
+        <div class="vitrine-produtos-banner-text">
+          <h3>Explore nossa Vitrine Online</h3>
+          <p>Veja todos os produtos disponíveis com preços e detalhes atualizados em tempo real.</p>
+        </div>
+        <a href="vitrine.html" class="btn-vitrine" aria-label="Acessar vitrine online">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg>
+          Ver Vitrine
+        </a>
+      </div>
+
       <div class="produtos-cta">
         <p>Quer saber se temos aquele produto específico? Fale com a gente!</p>
         <a href="https://wa.me/55SEUNUMERO" class="btn-primary" aria-label="Consultar produtos pelo WhatsApp">
@@ -1325,6 +1490,18 @@
     </div>
   </section>
 
+  <!-- VITRINE CTA PRÉ-CONTATO -->
+  <section id="vitrine-cta" aria-label="Vitrine online">
+    <div class="vitrine-cta-inner">
+      <h2>Quer ver nossos produtos antes de vir?</h2>
+      <p>Acesse nossa vitrine online e confira tudo o que temos disponível. Preços atualizados e fácil de navegar — direto do seu celular.</p>
+      <a href="vitrine.html" class="btn-vitrine-outline" aria-label="Acessar vitrine online">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg>
+        Acessar Vitrine Online
+      </a>
+    </div>
+  </section>
+
   <!-- CONTATO -->
   <section id="contato" aria-labelledby="contato-titulo">
     <div class="section-inner">
@@ -1347,43 +1524,27 @@
           </a>
           <div class="contato-items">
             <div class="contato-item">
-              <div class="contato-item-icon" aria-hidden="true">📍</div>
+              <div class="contato-item-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
               <div class="contato-item-text">
                 <h3>Endereço</h3>
                 <p>Rua da Alegria, 26</p>
               </div>
             </div>
             <div class="contato-item">
-              <div class="contato-item-icon" aria-hidden="true">✉️</div>
+              <div class="contato-item-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg></div>
               <div class="contato-item-text">
                 <h3>E-mail</h3>
                 <a href="mailto:marcelolimadigital29041981@gmail.com">marcelolimadigital29041981@gmail.com</a>
               </div>
             </div>
             <div class="contato-item">
-              <div class="contato-item-icon" aria-hidden="true">🕗</div>
+              <div class="contato-item-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg></div>
               <div class="contato-item-text">
                 <h3>Horário de atendimento</h3>
                 <p>Segunda a sábado: 08h às 22h</p>
               </div>
             </div>
           </div>
-        </div>
-        <div class="contato-form">
-          <h3>Envie uma mensagem</h3>
-          <div class="form-group">
-            <label for="nome">Seu nome</label>
-            <input type="text" id="nome" name="nome" placeholder="Como podemos te chamar?" autocomplete="name">
-          </div>
-          <div class="form-group">
-            <label for="email">Seu e-mail</label>
-            <input type="email" id="email" name="email" placeholder="seu@email.com" autocomplete="email">
-          </div>
-          <div class="form-group">
-            <label for="mensagem">Mensagem</label>
-            <textarea id="mensagem" name="mensagem" rows="5" placeholder="Como podemos te ajudar?"></textarea>
-          </div>
-          <button type="button" class="btn-form" onclick="enviarMensagem()">Enviar mensagem</button>
         </div>
       </div>
     </div>
@@ -1395,7 +1556,7 @@
       <div class="footer-grid">
         <div class="footer-brand">
           <div class="footer-logo">
-            <img src="1778531065566_screenshot_20260510_010802_chrome.jpg" alt="Logo Mercearia Vai Lá em Marcelo">
+            <img src="logo-pequena.png" alt="Logo Mercearia Vai Lá em Marcelo">
             <div class="footer-logo-text">Mercearia Vai Lá em Marcelo</div>
           </div>
           <p>Tudo o que sua família precisa em um só lugar. Qualidade, variedade e atendimento com carinho desde 2016.</p>
@@ -1404,9 +1565,11 @@
         <div class="footer-col">
           <h4>Navegação</h4>
           <ul>
+            <li><a href="#hero">Início</a></li>
             <li><a href="#sobre">Sobre nós</a></li>
             <li><a href="#produtos">Produtos</a></li>
             <li><a href="#diferenciais">Diferenciais</a></li>
+            <li><a href="vitrine.html">Vitrine</a></li>
             <li><a href="#contato">Contato</a></li>
           </ul>
         </div>
@@ -1420,7 +1583,7 @@
         </div>
       </div>
       <div class="footer-bottom">
-        <p>&copy; 2025 Mercearia Vai Lá em Marcelo. Todos os direitos reservados.</p>
+        <p>&copy; 2026 Mercearia Vai Lá em Marcelo. Todos os direitos reservados.</p>
         <p>Desenvolvido com <span>&#9829;</span> pela <span>MonteSite</span></p>
       </div>
     </div>
@@ -1449,22 +1612,6 @@
     function closeMobileNav() {
       mobileNav.classList.remove('open');
       hamburger.setAttribute('aria-expanded', 'false');
-    }
-
-    function enviarMensagem() {
-      const nome = document.getElementById('nome').value.trim();
-      const email = document.getElementById('email').value.trim();
-      const mensagem = document.getElementById('mensagem').value.trim();
-
-      if (!nome || !email || !mensagem) {
-        alert('Por favor, preencha todos os campos antes de enviar.');
-        return;
-      }
-
-      const texto = encodeURIComponent(
-        'Olá! Me chamo ' + nome + '.\n\n' + mensagem + '\n\nE-mail para contato: ' + email
-      );
-      window.open('https://wa.me/55SEUNUMERO?text=' + texto, '_blank');
     }
 
     document.querySelectorAll('a[href^="#"]').forEach(function(anchor) {
